@@ -1,0 +1,14 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-dotenv==1.0.0
+requests==2.31.0
+google-cloud-aiplatform>=1.60.0
+google-auth>=2.23.0
+amadeus==9.0.0
+reportlab==4.2.5
+
+# Firebase & BigQuery
+firebase-admin==6.3.0
+google-cloud-firestore==2.13.1
+google-cloud-bigquery==3.14.1
+google-cloud-storage==2.14.0

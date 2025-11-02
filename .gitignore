@@ -1,0 +1,52 @@
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Service account keys
+service-account-key.json
+*.json.key
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+
+# Build outputs
+frontend/build/
+frontend/dist/
+backend/dist/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Firebase
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Testing
+coverage/
+.pytest_cache/
+.coverage
+
+# Misc
+*.bak
+*.tmp
+.cache/
